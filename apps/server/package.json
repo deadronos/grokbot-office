@@ -15,18 +15,18 @@
   },
   "dependencies": {
     "@grokbot-office/shared": "workspace:*",
-    "@hono/node-server": "^2.1.8",
-    "better-sqlite3": "^13.1.1",
+    "@hono/node-server": "^2.1.11",
+    "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.18",
+    "hono": "^4.13.22",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "drizzle-kit": "^0.31.11",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
